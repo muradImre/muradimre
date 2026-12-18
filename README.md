@@ -33,7 +33,7 @@ Software engineer · Rice CS '26 · Houston · **open to full-time roles in the 
 <!-- recent:start -->
 - **[Intra-Domain-Routing-Protocols](https://github.com/muradImre/Intra-Domain-Routing-Protocols)**: Distance-vector routing protocol in C++ with poison reverse, triggered updates and link-failure recovery <sub>· Dec 10, 2026</sub>
 - **[PronunciationTrainerAI](https://github.com/muradImre/PronunciationTrainerAI)**: Streamlit app that scores pronunciation in English, Spanish and French using speech-to-text and character-level feedback <sub>· Dec 10, 2026</sub>
-- **[personal-webiste](https://github.com/muradImre/personal-webiste)**: Source for muradimre.com, my personal site (Next.js, TypeScript) <sub>· Sep 3, 2026</sub>
+- **[personal-website](https://github.com/muradImre/personal-website)**: Source for muradimre.com, my personal site (Next.js, TypeScript) <sub>· Sep 3, 2026</sub>
 - **[Muqaddim](https://github.com/muradImre/Muqaddim)**: Local-only macOS day tracker: 48 half-hour slots, six lanes, menu bar extra <sub>· Aug 30, 2026</sub>
 - **[bloom-cuckoo-project](https://github.com/muradImre/bloom-cuckoo-project)**: Benchmarking Bloom, Counting Bloom and Cuckoo filters as cache pre-filters under Zipf-distributed workloads <sub>· Jul 21, 2026</sub>
 <!-- recent:end -->
